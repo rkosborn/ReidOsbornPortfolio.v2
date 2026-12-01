@@ -4,14 +4,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- FIX: Standardized page title with portfolio branding -->
+    <!-- FIX: Updated page title to match the rest of the portfolio -->
     <title>Resume | Reid Osborn Cartography</title>
 
     <!--put your Bootstrap stylesheet links below this comment and above style.css-->
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- FIX: Added Charis SIL Google Font links so typography matches index.html -->
+    <!-- FIX: Added Charis SIL Google Font so Resume typography matches index.html and project pages -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
@@ -33,8 +33,8 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <!-- Unordered list for links on navbar -->
                 <ul class="navbar-nav">
+                    <!-- FIX: Moved "active" class and aria-current="page" from Home to Resume -->
                     <li class="nav-item">
-                        <!-- FIX: Moved "active" class and aria-current="page" to Resume -->
                         <a class="nav-link" href="index.html">Home</a>
                     </li>
                     <li class="nav-item">
@@ -53,14 +53,14 @@
 
     <div class="jumbotron">
         <div class="container">
-            <!-- FIX: Upgraded <h2> to <h1> for consistent semantic hierarchy -->
+            <!-- FIX: Upgraded <h2> to <h1> for proper top-level semantic heading hierarchy -->
             <h1>Resume</h1>
         </div>
     </div>
 
     <div class="container my-4">
         <div class="row">
-            <!-- FIX: Updated Bootstrap 3 "col-md-offset-1" to Bootstrap 5 "offset-md-1" -->
+            <!-- FIX: Replaced deprecated Bootstrap 3 "col-md-offset-1" with Bootstrap 5 "offset-md-1" so the column centers properly -->
             <div class="col-md-10 offset-md-1 resume">
                 <h3>Technical Skills</h3>
                 <p>
@@ -69,4 +69,71 @@
                 <hr>
                 <h3>Experience</h3>
                 <h4>University of Wisconsin–Madison, Jan 2025 - Present</h4>
-                <h6><i>Graduate Assistant – Grader/Reader: “Our Digital Globe: An Overview of GIScience and its Technology”
+                <h6><i>Graduate Assistant – Grader/Reader: “Our Digital Globe: An Overview of GIScience and its Technology”</i></h6>
+                <ul>
+                    <!-- FIX: Nested the sub-list inside its parent <li> (valid HTML requires <ul> inside <li> rather than as a direct child of another <ul>) -->
+                    <li>Autonomously &amp; remotely evaluated written assignments within strict deadline requirements.
+                        <ul>
+                            <li>3 written assignments per semester, 440 students, 14-day deadline, all assignments provided with itemized written feedback.</li>
+                        </ul>
+                    </li>
+                    <li>Used only 100.5 of the budgeted 120 hours for the original scope of first contract.</li>
+                    <li>Negotiated participation in grading 1/3 of final exams to productively utilize remaining hours.</li>
+                    <li>Communicated proactively with supervisor and coworkers about task status, issues, and estimated completion times.</li>
+                    <li>Documented student responses and verified plagiarism with custom productivity spreadsheet.</li>
+                </ul>
+                <h4>Greenacre Law, Jan 2023 - Oct 2023</h4>
+                <h6><i>Geospatial Consultant</i></h6>
+                <ul>
+                    <li>Designed and implemented market strategy proposal for a San Diego real estate law firm.</li>
+                    <li>Processed internal data into analyzable components, acquired proprietary demographic data (Esri Tapestry Segments) for cross-referencing with firm data, using Excel and ArcGIS Pro.</li>
+                    <li>Established high-quality clients from data and correlated their specific demographic affiliations to inform future marketing efforts.</li>
+                </ul>
+                <h4>Ventura County Resource Management Agency, Feb 2019 - Mar 2020</h4>
+                <h6><i>Planning &amp; GIS Intern</i></h6>
+                <ul>
+                    <li>Reviewed and summarized administrative law documents in response to applicant issues related to planned and ongoing development.</li>
+                    <li>Guided developer and private individual applicants through the permit application and submittal process via the Planning Office’s proprietary Accela operations software.</li>
+                    <li>Advised applicants and co-workers on conditions of cases via GIS maps, site plans, etc.</li>
+                    <li>Improved permit processing efficiency via creating team communication and coordination log.</li>
+                    <li>Drafted legal research memoranda for creation of countywide sidewalk vending legislation.</li>
+                </ul>
+                <h4>Carl Osborn, Ph.D, J.D., Sep 2018 - Present</h4>
+                <h6><i>Criminal Research Paralegal</i></h6>
+                <ul>
+                    <li>Drafted templates for legal briefs and supporting documents for Youth Offender Parole hearings and Not Guilty by Reason of Insanity pleas.</li>
+                    <li>Reviewed and synthesized highly sensitive and confidential medical, mental health, correctional, legal, and law enforcement records.</li>
+                    <li>Drafted legal memoranda for use by the California State Parole Board and California Appellate Court Hearings.</li>
+                </ul>
+                <hr>
+                <h3>Education</h3>
+                <h4>University of Wisconsin–Madison, Expected Graduation: May 2028</h4>
+                <!-- FIX: Cleaned up extra spacing around href attribute -->
+                <h6>M.S. <a href="https://geography.wisc.edu/gis/accelerated-non-thesis-masters-in-cartography-gis/">Cartography &amp; GIS</a></h6>
+                <ul>
+                    <li>Classes taken: Introduction to Cartography, Introduction to GIS, Graphic Design in Cartography</li>
+                </ul>
+                <h4>University of Michigan–Ann Arbor, Graduated: Apr 2018</h4>
+                <h6>B.A. <a href="https://lsa.umich.edu/pite">Environmental Studies</a>, Urban Planning Concentration</h6>
+                <ul>
+                    <li>Apr 2018: Using American Community Survey 5-year estimates and ArcMap, depicted trends in income inequality, poverty concentration, and household income in Detroit from 2007-2016.</li>
+                    <li>May 2017: Attended intensive field-based ecology course at the University of Michigan Biological Station in Pellston, MI.</li>
+                    <li>Jan 2017: Took first GIS course, “Minds and Megabytes, GIS &amp; the Human Experience”.</li>
+                    <li>Aug 2016: Motivated by personal project work, began learning ArcMap under Karl Longstreth of the Clark Map Library.</li>
+                </ul>
+                <!-- <hr>
+                <h3>Awards</h3>
+                <h4>World Map Awards</h4>
+                <ul>
+                    <li>Map of the Year, 2022</li>
+                </ul>-->
+            </div>
+        </div>
+    </div>
+
+    <!--put your external script links here-->
+    <script type="text/javascript" src="lib/jquery-3.5.1.min.js"></script>
+    <script type="text/javascript" src="lib/bootstrap.min.js"></script>
+</body>
+
+</html>
